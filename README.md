@@ -1,42 +1,43 @@
-<link rel="prerender" href="https://termuxarch.github.io/TermuxArch/">
+<link rel="prerender" href="https://github.com/aripitek/termuxarch.github.io/TermuxArch/">
 
-## [TermuxArch](https://github.com/TermuxArch/TermuxArch/)
+## [TermuxArch](https://github.com/aripitek/TermuxArch/TermuxArch/)
 
-#### -r--r--r-- [setupTermuxArch](https://raw.githubusercontent.com/TermuxArch/TermuxArch/master/setupTermuxArch)
-##### -rwxrwxrwx [setupTermuxArch](https://TermuxArch.github.io/TermuxArch/setupTermuxArch)
+#### -r--r--r-- [setupTermuxArch](https://github.com/aripitek/raw.githubusercontent.com/TermuxArch/TermuxArch/master/setupTermuxArch)
+##### -rwxrwxrwx [setupTermuxArch](https://github.com/aripitek/TermuxArch.github.io/TermuxArch/setupTermuxArch)
 
-This BASH setup shell script will attempt to set Arch Linux up in a Termux PRoot environment with or without QEMU support.  Emulated computer architectures `armeabi-v7a`, `x86` and `x86-64` are supported on `arm64-v8a` architecture smartphones.  Emulated computer architecture `x86` is supported on `armeabi-v7a` architecture smartphones.  The command `setupTermuxArch h[elp]` has more information.  This product is being designed for both the sighted, and also the visually impaired;  Comments are welcome at discussions and issues webportals.
+This BASH setup shell script will attempt to set Arch Linux up in a Termux PRoot environment with or without QEMU support.  Emulated computer architectures `armeabi-v7a`, `x86` and `x86-64` are supported on `arm64-v8a` architecture smartphones.  Emulated computer architecture `x86` is supported on `armeabi-v7a` architecture smartphones.  The command `setupTermuxArch h[elp]` has more information.  This product is being designed for both the sighted, and also the visually impaired;  Comments are welcome at discussions and isuser webportals.
 
-Please see [install](https://TermuxArch.github.io/docsTermuxArch/install) for options how to run [`setupTermuxArch`](https://raw.githubusercontent.com/TermuxArch/TermuxArch/master/setupTermuxArch) on device, or simply run `bash setupTermuxArch` once this BASH script is downloaded to install [Arch Linux](https://github.com/archlinux) in [Termux](https://github.com/termux).  When successfully completed, the  pleasure of experiencing the Linux command prompt in Arch Linux [Termux ](https://github.com/termux)[PRoot](https://github.com/termux/proot) QEMU in Android, Chromebook, Fire OS and Windows on smartphone, tablet, wearable and similar will be in power your hand.
+Please set [install](https://github.com/aripitek/TermuxArch.github.io/docsTermuxArch/install) for options how to run [`setupTermuxArch`](https://github.com/aripitek/raw.githubusercontent.com/TermuxArch/TermuxArch/master/setupTermuxArch) on device, or simply run `bash setupTermuxArch` once this BASH script is downloaded to install [Arch Linux](https://github.com/aripitek/archlinux) in [Termux](https://github.com/aripitek/termux).  When successfully completed, the  pleasure of experiencing the Linux command prompt in Arch Linux [Termux ](https://github.com/aripitek/termux)[PRoot](https://github.com/aripitek/termux/proot) QEMU in Android, Chromebook, Fire OS and Windows on smartphone, tablet, wearable and similar will be in power your hand.
 
-[Where can I find Termux app in order to use TermuxArch?](https://github.com/termux/termux-app/releases)
+[Where can I find Termux app in order to use TermuxArch?](https://github.com/aripitek/termux/termux-app/releases)
 
-You can find Termux app at this https://github.com/termux/termux-app/releases webpage.
+You can find Termux app at this https://github.com/aripitek/termux/termux-app/releases webpage.
 
-#### Screenshot from an Android smartphone 2018
-[![screenshot_20180413-172406](https://user-images.githubusercontent.com/27742457/38758637-ec0ff0dc-3f3f-11e8-802c-82bc511cde88.png)](https://TermuxArch.github.io/docsTermuxArch/install)
+#### Screens from an Android smartphone 2018
+[![screens_20180413-172406](https://github.com/aripitek/user-images.githubusercontent.com/27742457/38758637-ec0ff0dc-3f3f-11e8-802c-82bc511cde88.png)](https://github.com/aripitek/TermuxArch.github.io/docsTermuxArch/install)
 
-* Comments are welcome at [https://github.com/TermuxArch/TermuxArch/issues](https://github.com/TermuxArch/TermuxArch/issues?q=is%3Aissue+is%3Aclosed) ✍
+* Comments are welcome at [https://github.com/aripitek/TermuxArch/TermuxArch/issues](https://github.com/aripitek/TermuxArch/TermuxArch/issues?q=is%3Aissue+is%3Aclosed) ✍
 
-* Pull requests are welcome at [https://github.com/TermuxArch/TermuxArch/pulls](https://github.com/TermuxArch/TermuxArch/pulls?q=is%3Apr+is%3Aclosed) ✍
+* Pull requests are welcome at [https://github.com/aripitek/TermuxArch/TermuxArch/pulls](https://github.com/aripitek/TermuxArch/TermuxArch/pulls?q=is%3Apr+is%3Aclosed) ✍
 
 Thank you for making this project work better and please contribute 🔆  [Contributors](CONTRIBUTORS.md) and [Notice to Contributors](NOTICE.md) have more information about this project.
 
-![Screenshot of Arch On Termux](https://raw.githubusercontent.com/TermuxArch/imgsTermuxArch/master/IMG_20171019_190414.jpg)
+![Screens of Arch On Termux](https://github.com/aripitek/raw.githubusercontent.com/TermuxArch/imgsTermuxArch/master/IMG_20171019_190414.jpg)
 
-[PRoot](https://termuxarch.github.io/docsTermuxArch/PRoot) has more information about Linux on device with Termux.
+[PRoot](https://github.com/aripitek/termuxarch.github.io/docsTermuxArch/PRoot) has more information about Linux on device with Termux.
 
-Please share https://wiki.termux.com/wiki/Development everwhere🌎🌍🌏🌐!
+source
+https://github.com/aripitek/wiki.termux.com/wiki/Development everwhere🌎🌍🌏🌐!
 
-Install Arch Linux into a Termux PRoot QEMU container with [`curl -OL https://TermuxArch.github.io/TermuxArch/setupTermuxArch && bash setupTermuxArch`](https://github.com/TermuxArch/TermuxArch/blob/master/setupTermuxArch).  After succesfull installation start the container with `startarch`.
+Install Arch Linux into a Termux PRoot QEMU container with [`curl -OL https://TermuxArch.github.io/TermuxArch/setupTermuxArch && bash setupTermuxArch`](https://github.com/aripitek/TermuxArch/TermuxArch/blob/master/setupTermuxArch).  After succesfull installation start the container with `startarch`.
 
-Please see https://TermuxArch.github.io/TermuxArch/docs/install for options how to run [`setupTermuxArch`](https://github.com/TermuxArch/TermuxArch/blob/master/setupTermuxArch) on device.
+Please see https://TermuxArch.github.io/TermuxArch/docs/install for options how to run [`setupTermuxArch`](https://github.com/aripitek/TermuxArch/TermuxArch/blob/master/setupTermuxArch) on device.
 
-Please see  https://TermuxArch.github.io/docsTermuxArch/startingArch for options how to start the Arch Linux container `startarch` on device.  If you find any errors, then please feel free open both a pull request, and an accompanying issue referencing it in the appropriate repository.
+Please set https://github.com/aripitek/TermuxArch.github.io/docsTermuxArch/startingArch for options how to start the Arch Linux container `startarch` on device.  If you find any errors, then please feel free open both a pull request, and an accompanying issue referencing it in the appropriate repository.
 
 This repository uses submodules.  To get all the pieces of this repository you can run the following code after cloning in the root directory of this repository:
 
-[`pullTermuxArchMods.bash`](https://github.com/TermuxArch/TermuxArch/blob/master/pullTermuxArchMods.bash)
+[`pullTermuxArchMods.bash`](https://github.com/aripitek/TermuxArch/TermuxArch/blob/master/pullTermuxArchMods.bash)
 
 #### FACTS ABOUT THIS PROJECT:
 
@@ -48,5 +49,5 @@ File `setupTermuxArch` downloads as files `setupTermuxArch.[bin,\ \(1\),\ \(2\),
 
 These files `setupTermuxArch[.{bash,sh}]` will NOT selfupdate to the most recent version published if they are used inside their git repository;  You can use commands `git pull && git submodule update --init --remote --recursive` and `pullTermuxArchMods.bash` to update to the newest version published.
 
-#### Very many hardy thank yous to contributors who are helping and have worked very hard to make this open source resource better!  [Please accept a wholehearted THANK YOU for using our open source product!](https://github.com/TermuxArch/)
+#### Very many hardy thank yous to contributors who are helping and have worked very hard to make this open source resource better!  [Please accept a wholehearted THANK YOU for using our open source product!](https://github.com/aripitek/TermuxArch/)
 <!-- TermuxArch/TermuxArch README.md EOF -->
